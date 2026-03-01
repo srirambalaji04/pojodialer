@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background color of the button -->
+    <solid android:color="@color/colorPrimary" /> <!-- Replace with your desired color resource -->
+
+    <!-- This makes the rectangle into an oval/pill shape -->
+    <!-- Choose a radius large enough to make the ends fully rounded.
+         A common practice is to use a value half of the button's height.
+         If your button height is, for example, 48dp, use 24dp.
+         Or just use a very large value like 100dp to ensure it's always fully rounded. -->
+    <corners android:radius="100dp" />
+
+    <!-- Optional: Add padding if you want space between the drawable boundary and the button text/icon -->
+    <!-- <padding
+        android:left="16dp"
+        android:top="8dp"
+        android:right="16dp"
+        android:bottom="8dp" /> -->
+
+</shape>

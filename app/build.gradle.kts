@@ -2,6 +2,9 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.google.hilt)
+    alias(libs.plugins.kotlin.ksp)
+
 }
 
 android {
@@ -37,6 +40,7 @@ android {
     buildFeatures {
         compose = true
     }
+    buildToolsVersion = "35.0.0"
 }
 
 dependencies {
@@ -53,6 +57,10 @@ dependencies {
     
     // Material Design 3
     implementation("com.google.android.material:material:1.11.0")
+    
+    // Hilt
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.android.compiler)
     
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

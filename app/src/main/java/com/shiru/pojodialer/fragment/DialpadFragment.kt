@@ -13,6 +13,7 @@ import android.view.ViewGroup
 import android.widget.ImageButton
 import android.widget.TextView
 import android.widget.Toast
+import androidx.annotation.RequiresPermission
 import androidx.core.content.ContextCompat
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment
 import com.google.android.material.button.MaterialButton
@@ -35,6 +36,7 @@ class DialpadFragment : BottomSheetDialogFragment() {
         return inflater.inflate(R.layout.fragment_dialpad, container, false)
     }
 
+    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?android:attr/colorControlHighlight"> <!-- Default ripple color, or choose your own -->
+
+    <!-- The item that will be shown when not pressed (our oval shape) -->
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" /> <!-- Mask color, can be any color -->
+            <corners android:radius="100dp" />
+        </shape>
+    </item>
+
+    <!-- The actual background content (our oval shape drawable) -->
+    <item android:drawable="@drawable/oval_button_background" />
+
+</ripple>

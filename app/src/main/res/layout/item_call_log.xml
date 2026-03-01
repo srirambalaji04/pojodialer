@@ -2,15 +2,15 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:padding="16dp"
+    android:layout_height="@dimen/call_log_item_height"
+    android:padding="@dimen/bottom_sheet_padding"
     android:background="?attr/selectableItemBackground">
 
     <TextView
         android:id="@+id/phoneNumber"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:textSize="16sp"
+        android:textSize="@dimen/call_log_text_size"
         android:textColor="@android:color/black"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
@@ -20,7 +20,7 @@
         android:id="@+id/callTime"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:textSize="14sp"
+        android:textSize="@dimen/call_log_text_size"
         android:textColor="@android:color/darker_gray"
         android:layout_marginTop="4dp"
         app:layout_constraintStart_toStartOf="parent"
@@ -29,8 +29,8 @@
 
     <ImageButton
         android:id="@+id/dialButton"
-        android:layout_width="48dp"
-        android:layout_height="48dp"
+        android:layout_width="@dimen/dialpad_button_width"
+        android:layout_height="@dimen/dialpad_button_height"
         android:background="?attr/selectableItemBackgroundBorderless"
         android:src="@android:drawable/ic_menu_call"
         app:layout_constraintEnd_toEndOf="parent"

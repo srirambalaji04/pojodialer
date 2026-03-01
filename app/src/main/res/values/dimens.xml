@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base dimensions for mdpi -->
+    <dimen name="dialpad_button_width">48dp</dimen>
+    <dimen name="dialpad_button_height">48dp</dimen>
+    <dimen name="dialpad_button_text_size">24sp</dimen>
+    <dimen name="dialpad_button_margin">4dp</dimen>
+    <dimen name="dialpad_number_display_height">64dp</dimen>
+    <dimen name="dialpad_number_display_text_size">32sp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="call_log_item_height">72dp</dimen>
+    <dimen name="call_log_text_size">16sp</dimen>
+    <dimen name="search_bar_height">56dp</dimen>
+    <dimen name="bottom_sheet_padding">16dp</dimen>
+    <dimen name="dial_button_height">48dp</dimen>
+    <dimen name="dial_button_text_size">16sp</dimen>
+</resources>

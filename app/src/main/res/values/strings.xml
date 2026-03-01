@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">POJO Dialer</string>
+    <string name="search_contacts_or_numbers">Search contacts or numbers</string>
 </resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!--    android:Theme.Material.Light.NoActionBar-->
+    <!-- Theme.Material3.DayNight.NoActionBar-->
+    <!-- Theme.MaterialComponents.Light.NoActionBar -->
+    <!-- Base app theme -->
+    <style name="Theme.POJODialer" parent="android:Theme.Material.NoActionBar">
+        <!-- Customize your theme here -->
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorError">@color/md_theme_light_error</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="android:statusBarColor">@color/md_theme_light_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_light_surface</item>
+        <item name="android:windowBackground">#F5F5F5</item>
+    </style>
+
+
+</resources>
